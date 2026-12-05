@@ -1,0 +1,24 @@
+NAME                                          READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/pulse-api                     2/2     2            2           49s
+deployment.apps/pulse-mon-prometheus-server   1/1     1            1           2m37s
+deployment.apps/pulse-redis-master            1/1     1            1           2m37s
+
+NAME                                      TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/pulse-api                         ClusterIP   10.108.209.36   <none>        80/TCP     49s
+service/pulse-mon-alertmanager            ClusterIP   10.107.66.71    <none>        9093/TCP   2m37s
+service/pulse-mon-alertmanager-headless   ClusterIP   None            <none>        9093/TCP   2m37s
+service/pulse-mon-prometheus-server       ClusterIP   10.106.149.58   <none>        80/TCP     2m37s
+service/pulse-redis-headless              ClusterIP   None            <none>        6379/TCP   2m37s
+service/pulse-redis-master                ClusterIP   10.98.121.170   <none>        6379/TCP   2m37s
+
+NAME                                  CLASS   HOSTS        ADDRESS        PORTS   AGE
+ingress.networking.k8s.io/pulse-api   nginx   pulse.test   192.168.49.2   80      49s
+
+NAME                                            REFERENCE              TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse-api   Deployment/pulse-api   cpu: <unknown>/70%   2         5         2          49s
+NAME                                          READY   STATUS    RESTARTS   AGE     IP            NODE               NOMINATED NODE   READINESS GATES
+pulse-api-868bbb796-ltmhv                     1/1     Running   0          49s     10.244.0.19   sf-sentiment       <none>           <none>
+pulse-api-868bbb796-qg428                     1/1     Running   0          49s     10.244.1.9    sf-sentiment-m02   <none>           <none>
+pulse-mon-alertmanager-0                      1/1     Running   0          2m37s   10.244.1.5    sf-sentiment-m02   <none>           <none>
+pulse-mon-prometheus-server-64bdcd564-6pfgz   1/1     Running   0          68s     10.244.1.8    sf-sentiment-m02   <none>           <none>
+pulse-redis-master-7bf5c9ff84-jbsp2           1/1     Running   0          2m37s   10.244.1.7    sf-sentiment-m02   <none>           <none>

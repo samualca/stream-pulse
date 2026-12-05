@@ -1,0 +1,21 @@
+$ sed -n '/kind: HorizontalPodAutoscaler/,$p' k8s/app.yaml
+kind: HorizontalPodAutoscaler
+metadata: {name: pulse-api, namespace: pulse}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: pulse-api}
+  minReplicas: 2
+  maxReplicas: 5
+  behavior:
+    scaleUp:
+      policies: [{type: Pods, value: 1, periodSeconds: 45}]
+    scaleDown:
+      stabilizationWindowSeconds: 90
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target: {type: Utilization, averageUtilization: 70}
+
+$ kubectl -n pulse get ingress
+NAME        CLASS   HOSTS        ADDRESS        PORTS   AGE
+pulse-api   nginx   pulse.test   192.168.49.2   80      3m21s

@@ -1,0 +1,21 @@
+$ minikube version
+minikube version: v1.39.0
+commit: 7a9f6a841470a207de8cf4bafcccee0969d8ba10
+
+$ kubectl get nodes
+NAME               STATUS   ROLES           AGE    VERSION
+sf-sentiment       Ready    control-plane   173m   v1.37.0
+sf-sentiment-m02   Ready    <none>          168m   v1.37.0
+
+$ helm -n pulse list --short
+pulse-mon
+pulse-redis
+
+$ kubectl -n pulse get deploy,sts
+NAME                                          READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/pulse-api                     2/2     2            2           82s
+deployment.apps/pulse-mon-prometheus-server   1/1     1            1           3m10s
+deployment.apps/pulse-redis-master            1/1     1            1           3m10s
+
+NAME                                      READY   AGE
+statefulset.apps/pulse-mon-alertmanager   1/1     3m10s

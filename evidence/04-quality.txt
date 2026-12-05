@@ -1,0 +1,31 @@
+$ cat evidence/quality.json
+{
+  "seed": 2741,
+  "warmup": 50,
+  "evaluated": 600,
+  "hits_within_10pct": 580,
+  "accuracy": 0.9666666666666667,
+  "mae": 8.420407725544681,
+  "confusion": {
+    "tp": 20,
+    "tn": 580,
+    "fp": 0,
+    "fn": 0
+  },
+  "false_positive_rate": 0.0,
+  "stream": "quality-b74e6865"
+}
+
+$ sed -n '/if a.Ready {/,/latest :=/p' analytics.go
+	if a.Ready {
+		a.Sigma = math.Sqrt(math.Max(0, m2/float64(len(prior))))
+		deviation := current.RPS - a.Forecast
+		if a.Sigma > 0 {
+			z := deviation / a.Sigma
+			a.Z = &z
+			a.Anomaly = math.Abs(z) > 2
+		} else {
+			a.Anomaly = deviation != 0
+		}
+	}
+	latest := events

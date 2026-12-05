@@ -1,0 +1,33 @@
+$ python3 -m json.tool evidence/cache-fixed.json
+{
+    "endpoint": "http://10.244.0.19:8080/analyze",
+    "errors": 0,
+    "off": {
+        "count": 15000,
+        "mean_ms": 0.328258976933333,
+        "p95_ms": 0.48217
+    },
+    "on": {
+        "count": 15000,
+        "mean_ms": 0.22960879646666693,
+        "p95_ms": 0.365627
+    },
+    "rate": 500,
+    "reduction_pct": 30.052546129363343,
+    "seconds": 59.999234134,
+    "sha256": "08e35744a96e34f795e417a740374d38abd0491cc3a67ccca9cb6c462d9b7347"
+}
+
+$ rg 'cache=|^    Latency |Requests/sec:' evidence/cache-bench.txt | rg -v 'Running'
+cache=off
+    Latency    13.45ms   20.18ms  74.11ms   80.67%
+Requests/sec:   7508.08
+cache=on
+    Latency    11.30ms   18.09ms  75.17ms   81.74%
+Requests/sec:  19149.54
+cache=on
+    Latency    13.45ms   20.46ms  74.87ms   80.66%
+Requests/sec:  19203.80
+cache=off
+    Latency    12.85ms   19.53ms  74.74ms   81.02%
+Requests/sec:   7350.09

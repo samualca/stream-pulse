@@ -1,0 +1,18 @@
+$ python3 tests/cache_cycle.py
+Missing stream: 404; incomplete event: 400
+Read sequence: miss -> hit -> bypass; identical analysis
+POST invalidated the cache. Next read: miss; RPS = 670 anomaly = True
+
+$ curl -fsS -H 'Host: pulse.test' 'http://127.0.0.1:18085/analyze?stream=steady0' | python3 -m json.tool
+{
+    "timestamp": "2026-12-04T22:12:26.143186Z",
+    "rps": 404.1910281378419,
+    "baseline_count": 50,
+    "ready": true,
+    "forecast_rps": 404.7186611032026,
+    "next_forecast_rps": 404.8852061210173,
+    "smoothed_cpu": 42.00000000000001,
+    "sigma": 24.920284011733628,
+    "z_score": -0.0211728311407786,
+    "anomaly": false
+}

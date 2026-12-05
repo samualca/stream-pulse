@@ -1,0 +1,33 @@
+{
+  "target": "target=10.244.0.19:8080 stream=steady0",
+  "response_sha256": "08e35744a96e34f795e417a740374d38abd0491cc3a67ccca9cb6c462d9b7347",
+  "runs": [
+    {
+      "mode": "off",
+      "ms": 13.45,
+      "rps": 7508.08,
+      "requests": 112834
+    },
+    {
+      "mode": "on",
+      "ms": 11.3,
+      "rps": 19149.54,
+      "requests": 288044
+    },
+    {
+      "mode": "on",
+      "ms": 13.45,
+      "rps": 19203.8,
+      "requests": 288889
+    },
+    {
+      "mode": "off",
+      "ms": 12.85,
+      "rps": 7350.09,
+      "requests": 110548
+    }
+  ],
+  "off": 13.149999999999999,
+  "on": 12.375,
+  "gain": 5.893536121672994
+}

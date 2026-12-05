@@ -1,0 +1,16 @@
+{
+  "seed": 2741,
+  "warmup": 50,
+  "evaluated": 600,
+  "hits_within_10pct": 580,
+  "accuracy": 0.9666666666666667,
+  "mae": 8.420407725544681,
+  "confusion": {
+    "tp": 20,
+    "tn": 580,
+    "fp": 0,
+    "fn": 0
+  },
+  "false_positive_rate": 0.0,
+  "stream": "quality-b74e6865"
+}

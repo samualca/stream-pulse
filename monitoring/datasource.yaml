@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pulse-datasource
+  namespace: monitoring
+  labels: {grafana_datasource: "1"}
+data:
+  pulse.yaml: |
+    apiVersion: 1
+    datasources:
+      - name: StreamPulse
+        uid: stream-pulse
+        type: prometheus
+        access: proxy
+        url: http://pulse-mon-prometheus-server.pulse.svc
+        jsonData: {timeInterval: 5s}

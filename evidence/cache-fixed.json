@@ -1,0 +1,1 @@
+{"endpoint":"http://10.244.0.19:8080/analyze","errors":0,"off":{"count":15000,"mean_ms":0.328258976933333,"p95_ms":0.48217},"on":{"count":15000,"mean_ms":0.22960879646666693,"p95_ms":0.365627},"rate":500,"reduction_pct":30.052546129363343,"seconds":59.999234134,"sha256":"08e35744a96e34f795e417a740374d38abd0491cc3a67ccca9cb6c462d9b7347"}

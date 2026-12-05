@@ -1,0 +1,321 @@
+2026-12-04T22:09:43Z
+pulse-api   Deployment/pulse-api   cpu: <unknown>/70%   2     5     2     56s
+pulse-api   2/2   2     2     56s
+2026-12-04T22:09:50Z
+pulse-api   Deployment/pulse-api   cpu: <unknown>/70%   2     5     2     62s
+pulse-api   2/2   2     2     62s
+2026-12-04T22:09:56Z
+pulse-api   Deployment/pulse-api   cpu: <unknown>/70%   2     5     2     68s
+pulse-api   2/2   2     2     68s
+2026-12-04T22:10:02Z
+pulse-api   Deployment/pulse-api   cpu: <unknown>/70%   2     5     2     74s
+pulse-api   2/2   2     2     74s
+2026-12-04T22:10:08Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     80s
+pulse-api   2/2   2     2     80s
+2026-12-04T22:10:14Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     86s
+pulse-api   2/2   2     2     86s
+2026-12-04T22:10:20Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     92s
+pulse-api   2/2   2     2     92s
+2026-12-04T22:10:26Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     98s
+pulse-api   2/2   2     2     98s
+2026-12-04T22:10:32Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     104s
+pulse-api   2/2   2     2     104s
+2026-12-04T22:10:38Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     110s
+pulse-api   2/2   2     2     110s
+2026-12-04T22:10:44Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     116s
+pulse-api   2/2   2     2     116s
+2026-12-04T22:10:50Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     2m2s
+pulse-api   2/2   2     2     2m2s
+2026-12-04T22:10:56Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     2m8s
+pulse-api   2/2   2     2     2m8s
+2026-12-04T22:11:02Z
+pulse-api   Deployment/pulse-api   cpu: 32%/70%   2     5     2     2m15s
+pulse-api   2/2   2     2     2m15s
+2026-12-04T22:11:09Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     2     2m21s
+pulse-api   3/3   3     3     2m21s
+2026-12-04T22:11:15Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     2     2m27s
+pulse-api   3/3   3     3     2m27s
+2026-12-04T22:11:21Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     3     2m33s
+pulse-api   3/3   3     3     2m33s
+2026-12-04T22:11:27Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     3     2m39s
+pulse-api   3/3   3     3     2m39s
+2026-12-04T22:11:33Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     3     2m45s
+pulse-api   3/3   3     3     2m45s
+2026-12-04T22:11:39Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     3     2m51s
+pulse-api   3/3   3     3     2m51s
+2026-12-04T22:11:45Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     3     2m57s
+pulse-api   3/3   3     3     2m57s
+2026-12-04T22:11:51Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     3     3m3s
+pulse-api   4/4   4     4     3m3s
+2026-12-04T22:11:57Z
+pulse-api   Deployment/pulse-api   cpu: 370%/70%   2     5     3     3m9s
+pulse-api   4/4   4     4     3m9s
+2026-12-04T22:12:03Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m15s
+pulse-api   4/4   4     4     3m15s
+2026-12-04T22:12:09Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m21s
+pulse-api   4/4   4     4     3m21s
+2026-12-04T22:12:15Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m27s
+pulse-api   4/4   4     4     3m27s
+2026-12-04T22:12:21Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m34s
+pulse-api   4/4   4     4     3m34s
+2026-12-04T22:12:28Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m40s
+pulse-api   4/4   4     4     3m40s
+2026-12-04T22:12:34Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m46s
+pulse-api   5/5   5     5     3m46s
+2026-12-04T22:12:40Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m52s
+pulse-api   5/5   5     5     3m52s
+2026-12-04T22:12:46Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     4     3m58s
+pulse-api   5/5   5     5     3m58s
+2026-12-04T22:12:52Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     5     4m4s
+pulse-api   5/5   5     5     4m4s
+2026-12-04T22:12:58Z
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2     5     5     4m10s
+pulse-api   5/5   5     5     4m10s
+2026-12-04T22:13:04Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m16s
+pulse-api   5/5   5     5     4m16s
+2026-12-04T22:13:10Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m22s
+pulse-api   5/5   5     5     4m22s
+2026-12-04T22:13:16Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m28s
+pulse-api   5/5   5     5     4m28s
+2026-12-04T22:13:22Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m34s
+pulse-api   5/5   5     5     4m34s
+2026-12-04T22:13:28Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m40s
+pulse-api   5/5   5     5     4m40s
+2026-12-04T22:13:34Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m46s
+pulse-api   5/5   5     5     4m47s
+2026-12-04T22:13:41Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m53s
+pulse-api   5/5   5     5     4m53s
+2026-12-04T22:13:47Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     4m59s
+pulse-api   5/5   5     5     4m59s
+2026-12-04T22:13:53Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     5m5s
+pulse-api   5/5   5     5     5m5s
+2026-12-04T22:13:59Z
+pulse-api   Deployment/pulse-api   cpu: 173%/70%   2     5     5     5m11s
+pulse-api   5/5   5     5     5m11s
+2026-12-04T22:14:05Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m17s
+pulse-api   5/5   5     5     5m17s
+2026-12-04T22:14:11Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m23s
+pulse-api   5/5   5     5     5m23s
+2026-12-04T22:14:17Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m29s
+pulse-api   5/5   5     5     5m29s
+2026-12-04T22:14:23Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m35s
+pulse-api   5/5   5     5     5m35s
+2026-12-04T22:14:29Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m41s
+pulse-api   5/5   5     5     5m41s
+2026-12-04T22:14:35Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m47s
+pulse-api   5/5   5     5     5m47s
+2026-12-04T22:14:41Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m53s
+pulse-api   5/5   5     5     5m53s
+2026-12-04T22:14:47Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     5m59s
+pulse-api   5/5   5     5     5m59s
+2026-12-04T22:14:53Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     6m6s
+pulse-api   5/5   5     5     6m6s
+2026-12-04T22:15:00Z
+pulse-api   Deployment/pulse-api   cpu: 156%/70%   2     5     5     6m12s
+pulse-api   5/5   5     5     6m12s
+2026-12-04T22:15:06Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     6m18s
+pulse-api   5/5   5     5     6m18s
+2026-12-04T22:15:12Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     6m24s
+pulse-api   5/5   5     5     6m24s
+2026-12-04T22:15:18Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     6m30s
+pulse-api   5/5   5     5     6m30s
+2026-12-04T22:15:24Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     6m36s
+pulse-api   5/5   5     5     6m36s
+2026-12-04T22:15:30Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     6m42s
+pulse-api   5/5   5     5     6m42s
+2026-12-04T22:15:36Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     6m48s
+pulse-api   5/5   5     5     6m48s
+2026-12-04T22:15:42Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     6m54s
+pulse-api   5/5   5     5     6m54s
+2026-12-04T22:15:48Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     7m
+pulse-api   5/5   5     5     7m
+2026-12-04T22:15:54Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     7m6s
+pulse-api   5/5   5     5     7m6s
+2026-12-04T22:16:00Z
+pulse-api   Deployment/pulse-api   cpu: 167%/70%   2     5     5     7m12s
+pulse-api   5/5   5     5     7m12s
+2026-12-04T22:16:06Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     7m18s
+pulse-api   5/5   5     5     7m18s
+2026-12-04T22:16:12Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     7m25s
+pulse-api   5/5   5     5     7m25s
+2026-12-04T22:16:19Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     7m31s
+pulse-api   5/5   5     5     7m31s
+2026-12-04T22:16:25Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     7m37s
+pulse-api   5/5   5     5     7m37s
+2026-12-04T22:16:31Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     7m43s
+pulse-api   5/5   5     5     7m43s
+2026-12-04T22:16:37Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     7m49s
+pulse-api   5/5   5     5     7m49s
+2026-12-04T22:16:43Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     7m55s
+pulse-api   5/5   5     5     7m55s
+2026-12-04T22:16:49Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     8m1s
+pulse-api   5/5   5     5     8m1s
+2026-12-04T22:16:55Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     8m7s
+pulse-api   5/5   5     5     8m7s
+2026-12-04T22:17:01Z
+pulse-api   Deployment/pulse-api   cpu: 325%/70%   2     5     5     8m13s
+pulse-api   5/5   5     5     8m13s
+2026-12-04T22:17:07Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     8m19s
+pulse-api   5/5   5     5     8m19s
+2026-12-04T22:17:13Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     8m25s
+pulse-api   5/5   5     5     8m25s
+2026-12-04T22:17:19Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     8m31s
+pulse-api   5/5   5     5     8m31s
+2026-12-04T22:17:25Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     8m37s
+pulse-api   5/5   5     5     8m37s
+2026-12-04T22:17:31Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     8m44s
+pulse-api   5/5   5     5     8m44s
+2026-12-04T22:17:38Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     8m50s
+pulse-api   5/5   5     5     8m50s
+2026-12-04T22:17:44Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     8m56s
+pulse-api   5/5   5     5     8m56s
+2026-12-04T22:17:50Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     9m2s
+pulse-api   5/5   5     5     9m2s
+2026-12-04T22:17:56Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     9m8s
+pulse-api   5/5   5     5     9m8s
+2026-12-04T22:18:02Z
+pulse-api   Deployment/pulse-api   cpu: 609%/70%   2     5     5     9m14s
+pulse-api   5/5   5     5     9m14s
+2026-12-04T22:18:08Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     9m20s
+pulse-api   5/5   5     5     9m20s
+2026-12-04T22:18:14Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     9m26s
+pulse-api   5/5   5     5     9m26s
+2026-12-04T22:18:20Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     9m32s
+pulse-api   5/5   5     5     9m32s
+2026-12-04T22:18:26Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     9m38s
+pulse-api   5/5   5     5     9m38s
+2026-12-04T22:18:32Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     9m44s
+pulse-api   5/5   5     5     9m44s
+2026-12-04T22:18:38Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     9m50s
+pulse-api   5/5   5     5     9m50s
+2026-12-04T22:18:44Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     9m56s
+pulse-api   5/5   5     5     9m56s
+2026-12-04T22:18:50Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:18:57Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:03Z
+pulse-api   Deployment/pulse-api   cpu: 137%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:09Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:15Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:21Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:27Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:33Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:39Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:45Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     10m
+pulse-api   5/5   5     5     10m
+2026-12-04T22:19:51Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     11m
+pulse-api   5/5   5     5     11m
+2026-12-04T22:19:57Z
+pulse-api   Deployment/pulse-api   cpu: 21%/70%   2     5     5     11m
+pulse-api   5/5   5     5     11m
+2026-12-04T22:20:03Z
+pulse-api   Deployment/pulse-api   cpu: 5%/70%   2     5     5     11m
+pulse-api   5/5   5     5     11m
+2026-12-04T22:20:09Z
+pulse-api   Deployment/pulse-api   cpu: 5%/70%   2     5     5     11m
+pulse-api   5/5   5     5     11m
+2026-12-04T22:20:16Z
+pulse-api   Deployment/pulse-api   cpu: 5%/70%   2     5     5     11m
+pulse-api   5/5   5     5     11m
+2026-12-04T22:20:22Z
+pulse-api   Deployment/pulse-api   cpu: 5%/70%   2     5     5     11m
+pulse-api   2/2   2     2     11m
+2026-12-04T22:20:23Z
+pulse-api   Deployment/pulse-api   cpu: 5%/70%   2     5     5     11m
+pulse-api   2/2   2     2     11m

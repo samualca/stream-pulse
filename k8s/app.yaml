@@ -1,0 +1,73 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: pulse-config, namespace: pulse}
+data: {REDIS_ADDR: "pulse-redis-master:6379"}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: pulse-api, namespace: pulse}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: pulse-api}}
+  template:
+    metadata: {labels: {app: pulse-api}}
+    spec:
+      automountServiceAccountToken: false
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector: {matchLabels: {app: pulse-api}}
+      containers:
+        - name: api
+          image: streampulse:1
+          imagePullPolicy: Never
+          envFrom: [{configMapRef: {name: pulse-config}}]
+          ports: [{name: http, containerPort: 8080}]
+          resources:
+            requests: {cpu: 20m, memory: 24Mi}
+            limits: {cpu: 600m, memory: 128Mi}
+          readinessProbe: {httpGet: {path: /ready, port: http}, periodSeconds: 2}
+          livenessProbe: {httpGet: {path: /live, port: http}, periodSeconds: 10}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true
+            capabilities: {drop: ["ALL"]}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: pulse-api, namespace: pulse}
+spec:
+  selector: {app: pulse-api}
+  ports: [{name: http, port: 80, targetPort: http}]
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata: {name: pulse-api, namespace: pulse}
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: pulse.test
+      http:
+        paths:
+          - {path: /metrics, pathType: Exact, backend: {service: {name: pulse-api, port: {number: 80}}}}
+          - {path: /analyze, pathType: Exact, backend: {service: {name: pulse-api, port: {number: 80}}}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: pulse-api, namespace: pulse}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: pulse-api}
+  minReplicas: 2
+  maxReplicas: 5
+  behavior:
+    scaleUp:
+      policies: [{type: Pods, value: 1, periodSeconds: 45}]
+    scaleDown:
+      stabilizationWindowSeconds: 90
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target: {type: Utilization, averageUtilization: 70}

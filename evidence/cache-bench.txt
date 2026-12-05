@@ -1,0 +1,59 @@
+target=10.244.0.19:8080 stream=steady0
+08e35744a96e34f795e417a740374d38abd0491cc3a67ccca9cb6c462d9b7347  -
+08e35744a96e34f795e417a740374d38abd0491cc3a67ccca9cb6c462d9b7347  -
+cache=off
+Running 15s test @ http://10.244.0.19:8080/analyze?stream=steady0&cache=off
+  2 threads and 8 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    13.45ms   20.18ms  74.11ms   80.67%
+    Req/Sec     3.77k   330.07     6.33k    86.00%
+  Latency Distribution
+     50%  451.00us
+     75%   24.17ms
+     90%   49.36ms
+     99%   67.23ms
+  112834 requests in 15.03s, 44.55MB read
+Requests/sec:   7508.08
+Transfer/sec:      2.96MB
+cache=on
+Running 15s test @ http://10.244.0.19:8080/analyze?stream=steady0&cache=on
+  2 threads and 8 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    11.30ms   18.09ms  75.17ms   81.74%
+    Req/Sec     9.62k     0.95k   18.59k    86.00%
+  Latency Distribution
+     50%  169.00us
+     75%   18.19ms
+     90%   43.44ms
+     99%   62.63ms
+  288044 requests in 15.04s, 112.90MB read
+Requests/sec:  19149.54
+Transfer/sec:      7.51MB
+cache=on
+Running 15s test @ http://10.244.0.19:8080/analyze?stream=steady0&cache=on
+  2 threads and 8 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    13.45ms   20.46ms  74.87ms   80.66%
+    Req/Sec     9.65k     1.03k   19.58k    90.00%
+  Latency Distribution
+     50%  167.00us
+     75%   24.38ms
+     90%   49.72ms
+     99%   67.53ms
+  288889 requests in 15.04s, 113.23MB read
+Requests/sec:  19203.80
+Transfer/sec:      7.53MB
+cache=off
+Running 15s test @ http://10.244.0.19:8080/analyze?stream=steady0&cache=off
+  2 threads and 8 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    12.85ms   19.53ms  74.74ms   81.02%
+    Req/Sec     3.69k   370.95     7.48k    90.67%
+  Latency Distribution
+     50%  456.00us
+     75%   22.28ms
+     90%   47.62ms
+     99%   66.45ms
+  110548 requests in 15.04s, 43.65MB read
+Requests/sec:   7350.09
+Transfer/sec:      2.90MB

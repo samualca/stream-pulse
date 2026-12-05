@@ -1,0 +1,18 @@
+$ kubectl -n pulse get hpa
+NAME        REFERENCE              TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+pulse-api   Deployment/pulse-api   cpu: 262%/70%   2         5         4          3m21s
+
+$ kubectl -n pulse get deployment pulse-api
+NAME        READY   UP-TO-DATE   AVAILABLE   AGE
+pulse-api   4/4     4            4           3m21s
+
+$ kubectl -n pulse top pod -l app=pulse-api
+NAME                        CPU(cores)   MEMORY(bytes)   
+pulse-api-868bbb796-8g9nq   42m          7Mi             
+pulse-api-868bbb796-ltmhv   54m          14Mi            
+pulse-api-868bbb796-qg428   51m          12Mi
+
+$ kubectl -n pulse get events --field-selector reason=SuccessfulRescale
+LAST SEEN   TYPE     REASON              OBJECT                              MESSAGE
+67s         Normal   SuccessfulRescale   horizontalpodautoscaler/pulse-api   New size: 3; reason: cpu resource utilization (percentage of request) above target
+22s         Normal   SuccessfulRescale   horizontalpodautoscaler/pulse-api   New size: 4; reason: cpu resource utilization (percentage of request) above target

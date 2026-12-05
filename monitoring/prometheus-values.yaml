@@ -1,0 +1,45 @@
+configmapReload:
+  prometheus:
+    enabled: false
+server:
+  persistentVolume:
+    enabled: false
+  global:
+    scrape_interval: 5s
+    scrape_timeout: 4s
+    evaluation_interval: 5s
+  retention: 12h
+  resources:
+    requests: {cpu: 50m, memory: 128Mi}
+    limits: {memory: 512Mi}
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: false
+kube-state-metrics: {enabled: false}
+prometheus-node-exporter: {enabled: false}
+prometheus-pushgateway: {enabled: false}
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: pulse
+        rules:
+          - alert: PulseAnomalyBurst
+            expr: sum(increase(pulse_anomalies_total[1m])) > 5
+            labels: {severity: warning}
+            annotations: {summary: "More than five anomalous events in one minute"}
+  prometheus.yml:
+    scrape_configs:
+      - job_name: pulse
+        kubernetes_sd_configs:
+          - role: pod
+            namespaces: {names: [pulse]}
+        relabel_configs:
+          - {source_labels: [__meta_kubernetes_pod_label_app], regex: pulse-api, action: keep}
+          - {source_labels: [__meta_kubernetes_pod_container_port_name], regex: http, action: keep}
+          - {source_labels: [__meta_kubernetes_pod_name], target_label: pod}
+      - job_name: kube-state
+        static_configs:
+          - targets: ["obs-kube-state-metrics.monitoring.svc:8080"]
+        metric_relabel_configs:
+          - {source_labels: [namespace], regex: pulse, action: keep}

@@ -1,0 +1,5 @@
+$ curl -fsS localhost:19096/api/v2/alerts | python3 -c 'import json,sys; print([(a["labels"]["alertname"],a["status"]["state"],a["startsAt"]) for a in json.load(sys.stdin)])'
+[('PulseAnomalyBurst', 'active', '2026-12-04T22:09:38.930Z')]
+
+$ curl -fsS localhost:19095/api/v1/rules | python3 -c 'import json,sys; print([(r["name"],r["query"],r["state"]) for g in json.load(sys.stdin)["data"]["groups"] for r in g["rules"]])'
+[('PulseAnomalyBurst', 'sum(increase(pulse_anomalies_total[1m])) > 5', 'firing')]
